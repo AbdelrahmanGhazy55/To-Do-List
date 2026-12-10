@@ -1,0 +1,10 @@
+# Compiled files and IDE settings
+*.class
+*.iml
+.idea/
+out/
+.vscode/
+.DS_Store
+
+# Your saved tasks (personal data, created when the app runs)
+tasks.txt
